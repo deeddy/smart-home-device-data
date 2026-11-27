@@ -1,0 +1,80 @@
+{
+  "name": "smart-home-device-data",
+  "title": "Domotics Smart-Home Device Dataset",
+  "description": "Open dataset of smart-home devices: device type, protocol, local control without the vendor cloud, and Home Assistant support. CC BY 4.0.",
+  "homepage": "https://www.domotics.info/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "smart home",
+    "home automation",
+    "home assistant",
+    "zigbee",
+    "z-wave",
+    "thread",
+    "local control"
+  ],
+  "resources": [
+    {
+      "name": "smart-home",
+      "title": "Smart-home devices (full dataset)",
+      "path": "https://www.domotics.info/data/smart-home.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Device type"
+          },
+          {
+            "name": "protocol",
+            "type": "string",
+            "description": "Zigbee, Z-Wave, Thread, WiFi, Ethernet, Matter or ClearConnect"
+          },
+          {
+            "name": "works_without_the_cloud",
+            "type": "boolean",
+            "description": "1 = local control without the vendor cloud"
+          },
+          {
+            "name": "home_assistant",
+            "type": "string",
+            "description": "Supported, Partial or Cloud only"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Device page on domotics.info"
+          }
+        ]
+      }
+    },
+    {
+      "name": "smart-home-json",
+      "title": "Full dataset (JSON, with license metadata)",
+      "path": "https://www.domotics.info/data/smart-home.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

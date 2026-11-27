@@ -1,0 +1,147 @@
+name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
+"Aeotec Door Window Sensor 7",Aeotec,AeotecDoorWindow7,Sensor,Z-Wave,1,Supported,https://www.domotics.info/smart-home/aeotec-door-window-sensor-7/
+"Aeotec Z-Stick 7",Aeotec,ZWA010,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/aeotec-z-stick-7/
+"Amcrest ProHD IP2M-841B Pan Tilt",Amcrest,IP2M-841B,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/amcrest-prohd-ip2m-841b-pan-tilt/
+"Amcrest ProHD IP4M-1041B Pan Tilt",Amcrest,IP4M-1041B,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/amcrest-prohd-ip4m-1041b-pan-tilt/
+"Amcrest IP5M-B1276EB-AI PoE Bullet",Amcrest,IP5M-B1276EB-AI,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/amcrest-ip5m-b1276eb-ai-poe-bullet/
+"Aqara Door and Window Sensor P2",Aqara,DoorP2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/aqara-door-and-window-sensor-p2/
+"Aqara Door and Window Sensor T1",Aqara,DoorT1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-door-and-window-sensor-t1/
+"Aqara Presence Sensor FP2",Aqara,FP2,Sensor,WiFi,1,Supported,https://www.domotics.info/smart-home/aqara-presence-sensor-fp2/
+"Aqara Hub M3",Aqara,HubM3,Hub,Matter,1,Partial,https://www.domotics.info/smart-home/aqara-hub-m3/
+"Aqara Water Leak Sensor T1",Aqara,LeakT1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-water-leak-sensor-t1/
+"Aqara Motion Sensor P1",Aqara,MotionP1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-motion-sensor-p1/
+"Aqara Motion and Light Sensor P2",Aqara,MotionP2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/aqara-motion-and-light-sensor-p2/
+"Aqara Temperature and Humidity Sensor",Aqara,TempHumidity,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-temperature-and-humidity-sensor/
+"Aqara Temperature and Humidity Sensor T1",Aqara,TempT1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-temperature-and-humidity-sensor-t1/
+"Aqara Smart Lock U100",Aqara,U100,Lock,Zigbee,1,Partial,https://www.domotics.info/smart-home/aqara-smart-lock-u100/
+"Aqara Smart Lock U200",Aqara,U200,Lock,Thread,1,Supported,https://www.domotics.info/smart-home/aqara-smart-lock-u200/
+"Aqara Water Leak Sensor",Aqara,WaterLeak,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-water-leak-sensor/
+"ecobee Smart Thermostat Enhanced",ecobee,EcobeeEnhanced,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-enhanced/
+"ecobee Smart Thermostat Essential",ecobee,EcobeeEssential,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-essential/
+"ecobee Smart Thermostat Premium",ecobee,EcobeePremium,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-premium/
+"Ecolink Z-Wave Plus Garage Door Tilt Sensor",Ecolink,TILT-ZWAVE2.5-ECO,Sensor,Z-Wave,1,Supported,https://www.domotics.info/smart-home/ecolink-z-wave-plus-garage-door-tilt-sensor/
+"eufy Indoor Cam E220",eufy,EufyE220,Camera,WiFi,1,Partial,https://www.domotics.info/smart-home/eufy-indoor-cam-e220/
+"Eve Door and Window Matter 2-Pack",Eve,EveDoorWindowMatter2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/eve-door-and-window-matter-2-pack/
+"Eve Energy Matter",Eve,EveEnergyMatter,Plug,Thread,1,Supported,https://www.domotics.info/smart-home/eve-energy-matter/
+"Eve Energy Outlet Matter",Eve,EveEnergyOutlet,Plug,Thread,1,Supported,https://www.domotics.info/smart-home/eve-energy-outlet-matter/
+"Eve Motion Matter",Eve,EveMotionMatter,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/eve-motion-matter/
+"Generic Tuya WiFi Plug",Generic,TuyaPlug,Plug,WiFi,0,Partial,https://www.domotics.info/smart-home/generic-tuya-wifi-plug/
+"Google Nest Learning Thermostat 4th Gen",Google,NestLearning4,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/google-nest-learning-thermostat-4th-gen/
+"Google Nest Thermostat",Google,NestThermostat,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/google-nest-thermostat/
+"Govee Matter A19 1000 lm 2-Pack",Govee,GoveeMatterA19-2,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/govee-matter-a19-1000-lm-2-pack/
+"Home Assistant Green","Home Assistant",HAGreen,Hub,Ethernet,1,Supported,https://www.domotics.info/smart-home/home-assistant-green/
+"Home Assistant Connect ZBT-2","Home Assistant",ZBT-2,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/home-assistant-connect-zbt-2/
+"Home Assistant Connect ZWA-2","Home Assistant",ZWA-2,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/home-assistant-connect-zwa-2/
+"Honeywell Home T5 Smart Thermostat",Honeywell,RTH8800WF2022,Thermostat,WiFi,0,"Cloud only",https://www.domotics.info/smart-home/honeywell-home-t5-smart-thermostat/
+"Honeywell T6 Pro Z-Wave",Honeywell,TH6320ZW2003,Thermostat,Z-Wave,1,Supported,https://www.domotics.info/smart-home/honeywell-t6-pro-z-wave/
+"IKEA Tradfri Smart Plug",IKEA,TradfriPlug,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-smart-plug/
+"Inovelli Blue Series 2-1",Inovelli,Blue2-1,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/inovelli-blue-series-2-1/
+"Inovelli White Series Matter Dimmer",Inovelli,InovelliWhiteDimmer,Dimmer,Thread,1,Supported,https://www.domotics.info/smart-home/inovelli-white-series-matter-dimmer/
+"Inovelli White Series On-Off Switch",Inovelli,InovelliWhiteSwitch,Switch,Thread,1,Supported,https://www.domotics.info/smart-home/inovelli-white-series-on-off-switch/
+"Inovelli Red Series 2-1 Z-Wave",Inovelli,VZW31-SN,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/inovelli-red-series-2-1-z-wave/
+"Kwikset HomeConnect 620 Z-Wave LR",Kwikset,HC620-ZWLR,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/kwikset-homeconnect-620-z-wave-lr/
+"Kwikset HomeConnect 918 Z-Wave LR",Kwikset,HC918-ZWLR,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/kwikset-homeconnect-918-z-wave-lr/
+"Leviton Decora D315S Matter Switch",Leviton,D315S-1RW,Switch,WiFi,1,Supported,https://www.domotics.info/smart-home/leviton-decora-d315s-matter-switch/
+"Leviton Decora Z-Wave 800 Switch",Leviton,ZW15S-1RW,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/leviton-decora-z-wave-800-switch/
+"Leviton Decora Z-Wave 800 Dimmer",Leviton,ZW6HD-1RW,Dimmer,Z-Wave,1,Supported,https://www.domotics.info/smart-home/leviton-decora-z-wave-800-dimmer/
+"Lutron Caseta Smart Hub",Lutron,CasetaHub,Hub,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-smart-hub/
+"Lutron Caseta Dimmer",Lutron,CasetaPD,Dimmer,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-dimmer/
+"Lutron Caseta Pico Remote Wall Kit",Lutron,PJ2-WALL-WH-L01,Switch,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-pico-remote-wall-kit/
+"Meross Matter Smart Plug Mini",Meross,MerossMatterMini,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/meross-matter-smart-plug-mini/
+"Meross Matter Smart Thermostat",Meross,MerossMatterThermostat,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/meross-matter-smart-thermostat/
+"Minoston MP31ZP 800 Series Plug",Minoston,MP31ZP,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/minoston-mp31zp-800-series-plug/
+"Nanoleaf Essentials Matter A19 2-Pack",Nanoleaf,NanoleafEssentialsWiFi,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/nanoleaf-essentials-matter-a19-2-pack/
+"Philips Hue White A19",Philips,HueA19,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-a19/
+"Philips Hue Bridge",Philips,HueBridge,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bridge/
+"Philips Hue Bridge Pro",Philips,HueBridgePro,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bridge-pro/
+"Philips Hue White and Color Ambiance A19",Philips,HueColorA19,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-a19/
+"Philips Hue White and Color Ambiance GU10",Philips,HueColorGU10,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-gu10/
+"Philips Hue Essential Color A19",Philips,HueEssentialA19,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-essential-color-a19/
+"Philips Hue Essential Color BR30 2-Pack",Philips,HueEssentialBR30-2,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-essential-color-br30-2-pack/
+"Philips Hue Lightstrip Plus 2m",Philips,HueLightstripPlus2m,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lightstrip-plus-2m/
+"Philips Hue Outdoor Motion Sensor",Philips,HueOutdoorMotion,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-outdoor-motion-sensor/
+"Philips Hue Solo Lightstrip 16 ft",Philips,HueSoloLightstrip16,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-solo-lightstrip-16-ft/
+"Philips Hue White Ambiance A19 1100 lm 2-Pack",Philips,HueWhiteAmbianceA19-1100-2,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-a19-1100-lm-2-pack/
+"Reolink RLC-510A 2-Pack",Reolink,RLC-510A,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-510a-2-pack/
+"Reolink RLC-520A 2-Pack with Junction Boxes",Reolink,RLC-520A-2JB,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-520a-2-pack-with-junction-boxes/
+"Reolink RLC-810A 2-Pack",Reolink,RLC-810A,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-810a-2-pack/
+"Reolink RLC-820A 4-Pack",Reolink,RLC-820A-4,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-820a-4-pack/
+"Ring Video Doorbell",Ring,RingDoorbell,Camera,WiFi,0,Partial,https://www.domotics.info/smart-home/ring-video-doorbell/
+"Schlage Connect BE469ZP Z-Wave",Schlage,BE469ZP-Camelot-SN,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/schlage-connect-be469zp-z-wave/
+"Schlage Encode Deadbolt",Schlage,Encode,Lock,WiFi,0,Supported,https://www.domotics.info/smart-home/schlage-encode-deadbolt/
+"Schlage Encode Plus",Schlage,EncodePlus,Lock,WiFi,0,Supported,https://www.domotics.info/smart-home/schlage-encode-plus/
+"Sengled Zigbee Soft White A19 4-Pack",Sengled,SengledSoftWhiteA19-4,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-zigbee-soft-white-a19-4-pack/
+"Sensibo Air Pro",Sensibo,SensiboAirPro,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/sensibo-air-pro/
+"Sensibo Sky",Sensibo,SensiboSky,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/sensibo-sky/
+"Shelly 1 Mini Gen4 2-Pack",Shelly,Shelly1MiniGen4-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1-mini-gen4-2-pack/
+"Shelly 1PM Gen3",Shelly,Shelly1PMGen3,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1pm-gen3/
+"Shelly 1PM Mini Gen3 2-Pack",Shelly,Shelly1PMMiniGen3-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1pm-mini-gen3-2-pack/
+"Shelly 1PM Mini Gen4 2-Pack",Shelly,Shelly1PMMiniGen4-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1pm-mini-gen4-2-pack/
+"Shelly 2PM Gen4 2-Pack",Shelly,Shelly2PMGen4-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-2pm-gen4-2-pack/
+"Shelly H&T Gen3",Shelly,ShellyHTGen3,Sensor,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-ht-gen3/
+"Shelly Plus 1",Shelly,ShellyPlus1,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-plus-1/
+"Shelly Plus 1PM",Shelly,ShellyPlus1PM,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-plus-1pm/
+"Shelly Plus 2PM",Shelly,ShellyPlus2PM,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-plus-2pm/
+"Shelly Pro 2PM",Shelly,ShellyPro2PM,Relay,Ethernet,1,Supported,https://www.domotics.info/smart-home/shelly-pro-2pm/
+"Shelly Pro 4PM",Shelly,ShellyPro4PM,Relay,Ethernet,1,Supported,https://www.domotics.info/smart-home/shelly-pro-4pm/
+"Shelly Z-Wave Plug US LR",Shelly,ShellyZWavePlugUS,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/shelly-z-wave-plug-us-lr/
+"SMLIGHT SLZB-06M",SMLIGHT,SLZB-06M,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06m/
+"SMLIGHT SLZB-06P7 U",SMLIGHT,SLZB-06P7U,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06p7-u/
+"SMLIGHT SLZB-06U",SMLIGHT,SLZB-06U,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06u/
+"SMLIGHT SLZB-07",SMLIGHT,SLZB-07,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-07/
+"SONOFF Zigbee and Thread Dongle Lite MG21",SONOFF,Dongle-LMG21,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-and-thread-dongle-lite-mg21/
+"SONOFF Z-Wave 800 PoE Dongle Max",SONOFF,Dongle-MZG23,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/sonoff-z-wave-800-poe-dongle-max/
+"SONOFF Zigbee Dongle Plus MG24",SONOFF,Dongle-PMG24,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-dongle-plus-mg24/
+"SONOFF Z-Wave 800 Dongle Plus",SONOFF,Dongle-PZG23,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/sonoff-z-wave-800-dongle-plus/
+"SONOFF S40 Lite Zigbee Plug",SONOFF,S40ZBTPB,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-s40-lite-zigbee-plug/
+"SONOFF S41s Matter Plug 4-Pack",SONOFF,S41sMatter4,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/sonoff-s41s-matter-plug-4-pack/
+"SONOFF S61s Matter Plug 4-Pack",SONOFF,S61sMatter4,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/sonoff-s61s-matter-plug-4-pack/
+"SONOFF SNZB-02 Temp Sensor",SONOFF,SNZB-02,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02-temp-sensor/
+"SONOFF SNZB-02DR2 Display Sensor",SONOFF,SNZB-02DR2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02dr2-display-sensor/
+"SONOFF SNZB-02WD Waterproof Sensor",SONOFF,SNZB-02WD,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02wd-waterproof-sensor/
+"SONOFF SNZB-03P Motion Sensor",SONOFF,SNZB-03P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-03p-motion-sensor/
+"SONOFF SNZB-04PR2 Door Sensor",SONOFF,SNZB-04PR2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-04pr2-door-sensor/
+"SONOFF SNZB-05P Water Leak Sensor",SONOFF,SNZB-05P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-05p-water-leak-sensor/
+"SONOFF SNZB-06P Presence Sensor",SONOFF,SNZB-06P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-06p-presence-sensor/
+"SONOFF Zigbee Dongle Plus E",SONOFF,ZBDongle-E,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-dongle-plus-e/
+"SONOFF Zigbee Dongle Plus P",SONOFF,ZBDongle-P,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-dongle-plus-p/
+"SONOFF ZBMINI-L2 Switch",SONOFF,ZBMINI-L2,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zbmini-l2-switch/
+"SONOFF ZBMINIR2 Relay",SONOFF,ZBMINIR2,Relay,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zbminir2-relay/
+"THIRDREALITY Zigbee Color Bulb ZL1 4-Pack",THIRDREALITY,3RCB01057Z-4,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-color-bulb-zl1-4-pack/
+"THIRDREALITY Zigbee Contact Sensor",THIRDREALITY,3RDS17BZ,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-contact-sensor/
+"THIRDREALITY Garage Door Tilt Sensor",THIRDREALITY,3RDTS01056Z,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-garage-door-tilt-sensor/
+"THIRDREALITY Zigbee Smart Plug",THIRDREALITY,3RSP02028BZ,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-smart-plug/
+"THIRDREALITY Temperature and Humidity Sensor Lite",THIRDREALITY,3RTHS0224Z,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-temperature-and-humidity-sensor-lite/
+"THIRDREALITY Zigbee Vibration Sensor",THIRDREALITY,3RVS01031Z,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-vibration-sensor/
+"THIRDREALITY Zigbee Motion Sensor",THIRDREALITY,TRMotion,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-motion-sensor/
+"TP-Link Kasa EP25 2-Pack",TP-Link,EP25P2,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-kasa-ep25-2-pack/
+"TP-Link Kasa KP125M Matter 2-Pack",TP-Link,KP125MP2,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-kasa-kp125m-matter-2-pack/
+"TP-Link Kasa KS205 Matter Switch",TP-Link,KS205,Switch,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-kasa-ks205-matter-switch/
+"TP-Link Kasa KS225 Matter Dimmer",TP-Link,KS225,Dimmer,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-kasa-ks225-matter-dimmer/
+"TP-Link Tapo P110M 4-Pack",TP-Link,P110MP4,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-p110m-4-pack/
+"TP-Link Tapo P125M",TP-Link,P125M,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-p125m/
+"TP-Link Tapo S505 Matter Switch",TP-Link,S505,Switch,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-s505-matter-switch/
+"TP-Link Tapo C110",TP-Link,TapoC110,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c110/
+"TP-Link Tapo C120",TP-Link,TapoC120,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c120/
+"TP-Link Tapo C200",TP-Link,TapoC200,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c200/
+"TP-Link Tapo C210",TP-Link,TapoC210,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c210/
+"TP-Link Tapo C325WB",TP-Link,TapoC325WB,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c325wb/
+"WiZ Color A19 Bulb",WiZ,WiZColorA19,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/wiz-color-a19-bulb/
+"WiZ Tunable White A19 6-Pack",WiZ,WiZTunableA19-6,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/wiz-tunable-white-a19-6-pack/
+"Wyze Cam v3",Wyze,WyzeCamV3,Camera,WiFi,0,Partial,https://www.domotics.info/smart-home/wyze-cam-v3/
+"Yale Assure Lock 2 Touch Z-Wave",Yale,YaleAL2TouchZW,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-2-touch-z-wave/
+"Yale Assure Lock 2 Wi-Fi Extended Range",Yale,YaleAL2WiFiER,Lock,WiFi,0,"Cloud only",https://www.domotics.info/smart-home/yale-assure-lock-2-wi-fi-extended-range/
+"Yale Smart Lock with Matter",Yale,YaleMatterLock,Lock,Thread,1,Supported,https://www.domotics.info/smart-home/yale-smart-lock-with-matter/
+"Yale Assure SL Z-Wave",Yale,YRD256-ZW2-0BP,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-sl-z-wave/
+"Yale Assure Lock 2 Z-Wave",Yale,YRD450-ZW2,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-2-z-wave/
+"Zooz ZEN14 800LR Outdoor Double Plug",Zooz,ZEN14,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen14-800lr-outdoor-double-plug/
+"Zooz ZEN16 800LR MultiRelay",Zooz,ZEN16,Relay,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen16-800lr-multirelay/
+"Zooz ZEN30 800LR Double Switch",Zooz,ZEN30,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen30-800lr-double-switch/
+"Zooz ZEN32 800LR Scene Controller",Zooz,ZEN32,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen32-800lr-scene-controller/
+"Zooz ZEN51 Smart Relay",Zooz,ZEN51,Relay,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen51-smart-relay/
+"Zooz ZEN55 Sensor",Zooz,ZEN55,Sensor,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen55-sensor/
+"Zooz ZEN58 800LR Low Voltage Relay",Zooz,ZEN58,Relay,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen58-800lr-low-voltage-relay/
+"Zooz ZEN75 800LR Heavy Duty Switch",Zooz,ZEN75,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen75-800lr-heavy-duty-switch/
+"Zooz ZEN76 800LR Switch",Zooz,ZEN76,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen76-800lr-switch/
+"Zooz ZEN77 800LR Dimmer",Zooz,ZEN77,Dimmer,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen77-800lr-dimmer/
+"Zooz ZST39 800LR Z-Wave Stick",Zooz,ZST39LR,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zst39-800lr-z-wave-stick/

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Domotics Smart-Home Device Dataset
+message: "If you use this dataset, please cite it and link to domotics.info."
+type: dataset
+authors:
+  - name: Domotics
+url: "https://www.domotics.info/data/"
+repository-code: "https://github.com/deeddy/smart-home-device-data"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - smart home
+  - home automation
+  - Home Assistant
+  - Zigbee
+  - Z-Wave
+  - local control
