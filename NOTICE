@@ -10,6 +10,11 @@ NOTICE - sources
    documentation. Home Assistant is a trademark of its owners and does not
    endorse this project.
 
-3. Specifications
+3. Zigbee device compatibility
+   Part of the device list and its Zigbee compatibility comes from
+   zigbee.blakadder.com - https://zigbee.blakadder.com
+   Copyright (c) blakadder. Used under the MIT License.
+
+4. Specifications
    Compiled from manufacturer spec sheets and product pages. Product and brand
    names are trademarks of their respective owners.
