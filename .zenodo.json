@@ -1,0 +1,24 @@
+{
+  "title": "Smart-Home Device Dataset: protocol, local control and Home Assistant support",
+  "upload_type": "dataset",
+  "description": "<p>Open dataset of 217 smart-home devices (sensors, hubs, plugs, cameras, bulbs, lights, relays, switches, remotes, locks and thermostats): device type, protocol (Zigbee, Z-Wave, Thread, Wi-Fi), whether each device works without the vendor cloud, and its Home Assistant support. CSV and JSON.</p><p>Maintained at <a href=\"https://www.domotics.info/data/\">domotics.info/data/</a>, where the same data powers a smart-home device comparison. Part of the Zigbee compatibility data comes from zigbee.blakadder.com (MIT License). Prices are not included.</p>",
+  "creators": [
+    { "name": "Domotics" }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "smart home",
+    "home automation",
+    "Home Assistant",
+    "Zigbee",
+    "Z-Wave",
+    "Thread",
+    "local control",
+    "dataset"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://www.domotics.info/data/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://github.com/deeddy/smart-home-device-data", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
