@@ -2,7 +2,7 @@
 
 **Cite:** Domotics (2026), *Smart-Home Device Dataset*. https://www.domotics.info/data/
 
-An open dataset of 529 smart-home devices: device type, protocol (Zigbee, Z-Wave, Thread, Wi-Fi...), whether each one works without the vendor cloud, and how well Home Assistant supports it.
+An open dataset of 217 smart-home devices: device type, protocol (Zigbee, Z-Wave, Thread, Wi-Fi...), whether each one works without the vendor cloud, and how well Home Assistant supports it.
 
 Maintained at [domotics.info](https://www.domotics.info/), where the same data powers a sortable smart-home device comparison with daily US prices.
 
@@ -12,8 +12,8 @@ Maintained at [domotics.info](https://www.domotics.info/), where the same data p
 
 | File | Rows | What it is |
 |------|------|------------|
-| [`data/smart-home-2026-11-27.csv`](data/smart-home-2026-11-27.csv) | 529 | One flat row per device. |
-| [`data/smart-home-2026-11-27.json`](data/smart-home-2026-11-27.json) | 529 | The same rows as JSON (mirror of the live API). |
+| [`data/smart-home-2026-11-27.csv`](data/smart-home-2026-11-27.csv) | 217 | One flat row per device. |
+| [`data/smart-home-2026-11-27.json`](data/smart-home-2026-11-27.json) | 217 | The same rows as JSON (mirror of the live API). |
 
 Prices are not included.
 

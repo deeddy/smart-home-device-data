@@ -1,27 +1,9 @@
 name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
-"3A Nue RGBW LED Strip Controller","3A Nue",3A12S-15,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/3a-nue-rgbw-led-strip-controller/
-"3A Nue Smart Light Dimmer","3A Nue",HGZB-02A,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/3a-nue-smart-light-dimmer/
-"AXIS Gear Window Shades Retrofit Motor",AXIS,GR-ZB01-W,Cover,Zigbee,1,Supported,https://www.domotics.info/smart-home/axis-gear-window-shades-retrofit-motor/
-"AduroSmart ERIA Colors and White A19 60W Bulb",AduroSmart,81809,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/adurosmart-eria-colors-and-white-a19-60w-bulb/
-"AduroSmart ERIA Colors and White BR30 65W Bulb",AduroSmart,81813,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/adurosmart-eria-colors-and-white-br30-65w-bulb/
-"AduroSmart ERIA Wireless Contact Sensor",AduroSmart,81822,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/adurosmart-eria-wireless-contact-sensor/
-"AduroSmart ERIA Motion Sensor",AduroSmart,81823,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/adurosmart-eria-motion-sensor/
-"AduroSmart ERIA Smart Wireless Dimming Switch Remote",AduroSmart,81825,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/adurosmart-eria-smart-wireless-dimming-switch-remote/
 "Aeotec Door Window Sensor 7",Aeotec,AeotecDoorWindow7,Sensor,Z-Wave,1,Supported,https://www.domotics.info/smart-home/aeotec-door-window-sensor-7/
 "Aeotec Z-Stick 7",Aeotec,ZWA010,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/aeotec-z-stick-7/
-"AiDot Linkind Water Leak Sensor","AiDot Linkind",LS21001,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-water-leak-sensor/
-"AiDot Linkind 9W A19 Bulb, Dimmable & Tunable","AiDot Linkind",ZL1000100-CCT-US-V1A02,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-9w-a19-bulb-dimmable-tunable/
-"AiDot Linkind A19 9W E26 2700k Dimmable Bulb","AiDot Linkind",ZL100050004,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-a19-9w-e26-2700k-dimmable-bulb/
-"AiDot Linkind PIR Motion Sensor","AiDot Linkind",ZS1100400-IN-V1A02,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-pir-motion-sensor/
-"AiDot Linkind Door Window Sensor","AiDot Linkind",ZS110050078,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-door-window-sensor/
-"AiDot Linkind Security Keypad","AiDot Linkind",ZS130000078,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-security-keypad/
-"AiDot Linkind Control Outlet","AiDot Linkind",ZS190000118,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-control-outlet/
-"AiDot Linkind 5-Key Smart Bulb Dimmer Switch Light Remote Control","AiDot Linkind",ZS230002,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-5-key-smart-bulb-dimmer-switch-light-remote-control/
-"AiDot Linkind 1-Key Remote Control","AiDot Linkind",ZS232000178,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/aidot-linkind-1-key-remote-control/
 "Amcrest ProHD IP2M-841B Pan Tilt",Amcrest,IP2M-841B,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/amcrest-prohd-ip2m-841b-pan-tilt/
 "Amcrest ProHD IP4M-1041B Pan Tilt",Amcrest,IP4M-1041B,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/amcrest-prohd-ip4m-1041b-pan-tilt/
 "Amcrest IP5M-B1276EB-AI PoE Bullet",Amcrest,IP5M-B1276EB-AI,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/amcrest-ip5m-b1276eb-ai-poe-bullet/
-"Aqara TVOC Air Quality Monitor",Aqara,AAQS-S01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-tvoc-air-quality-monitor/
 "Aqara Vibration Sensor",Aqara,DJT11LM,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-vibration-sensor/
 "Aqara Door and Window Sensor P2",Aqara,DoorP2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/aqara-door-and-window-sensor-p2/
 "Aqara Door and Window Sensor T1",Aqara,DoorT1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-door-and-window-sensor-t1/
@@ -33,7 +15,6 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "Aqara Cube T1 Pro",Aqara,MFCZQ12LM,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-cube-t1-pro/
 "Aqara Motion Sensor P1",Aqara,MotionP1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-motion-sensor-p1/
 "Aqara Motion and Light Sensor P2",Aqara,MotionP2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/aqara-motion-and-light-sensor-p2/
-"Aqara Illuminance and Motion Sensor P1",Aqara,RTCGQ14LM,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-illuminance-and-motion-sensor-p1/
 "Aqara Temperature and Humidity Sensor",Aqara,TempHumidity,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-temperature-and-humidity-sensor/
 "Aqara Temperature and Humidity Sensor T1",Aqara,TempT1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-temperature-and-humidity-sensor-t1/
 "Aqara Smart Lock U100",Aqara,U100,Lock,Zigbee,1,Partial,https://www.domotics.info/smart-home/aqara-smart-lock-u100/
@@ -42,195 +23,60 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "Aqara US Wall Switch (No Neutral, Double Rocker)",Aqara,WS-USC02,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-us-wall-switch-no-neutral-double-rocker/
 "Aqara US Wall Switch (With Neutral, Single Rocker)",Aqara,WS-USC03,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-us-wall-switch-with-neutral-single-rocker/
 "Aqara Water Leak Sensor",Aqara,WaterLeak,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/aqara-water-leak-sensor/
-"Belkin Wemo® Smart LED Bulb",Belkin,F7C033,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/belkin-wemo-smart-led-bulb/
-"Blaupunkt Roller Shutter Relay",Blaupunkt,SCM-S1,Cover,Zigbee,1,Supported,https://www.domotics.info/smart-home/blaupunkt-roller-shutter-relay/
-"Bosch Wireless TriTech Motion Detector",Bosch,ISW-ZDL1-WP11G,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/bosch-wireless-tritech-motion-detector/
-"Bosch Wireless PIR Motion Detector",Bosch,ISW-ZPR1-WP13,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/bosch-wireless-pir-motion-detector/
-"Brimate Motion Sensor",Brimate,BMMS001,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/brimate-motion-sensor/
-"CREE Connected 60W Soft White Dimmable Bulb",CREE,B00TN589ZG,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/cree-connected-60w-soft-white-dimmable-bulb/
-"Centralite 3-Series Pearl Thermostat",Centralite,3000-G,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-pearl-thermostat/
-"Centralite 3-Series Smart Dimming Outlet",Centralite,3100-G,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-smart-dimming-outlet/
-"Centralite 3-Series Smart Switch",Centralite,3130-G,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-smart-switch/
-"Centralite 3-Series Smart Outlet",Centralite,3200-G,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-smart-outlet/
-"Centralite 3-Series Temp & Humidity Sensor",Centralite,3310-G,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-temp-humidity-sensor/
 "Centralite 3-Series Water Sensor",Centralite,3315-C,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-water-sensor/
-"Centralite 3-Series Micro Door Sensor",Centralite,3323-G,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-micro-door-sensor/
-"Centralite 3-Series Micro Motion Sensor",Centralite,3328-G,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-micro-motion-sensor/
-"Centralite 3-Series Night Light Repeater",Centralite,3420-G,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-3-series-night-light-repeater/
-"Centralite 4-Series Smart Outlet",Centralite,4200-C,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-4-series-smart-outlet/
-"Centralite On/Off Lighting Control Module",Centralite,4256050-ZHAC,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/centralite-onoff-lighting-control-module/
-"Commercial Electric LED T41 4"" Recessed Light","Commercial Electric",53170161,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/commercial-electric-led-t41-4-recessed-light/
-"Cree Connected Daylight",Cree,BA19-08050OMF-12CE26-1C100,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/cree-connected-daylight/
-"Danalock V3 Smart Lock",Danalock,V3-BTZB,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/danalock-v3-smart-lock/
 "Develco frient Wireless Keypad",Develco,KEYZB-110,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/develco-frient-wireless-keypad/
-"Digi XBee Series 2C",Digi,XB24CZ7,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/digi-xbee-series-2c/
-"Digi XBee 3",Digi,XB3-24Z8,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/digi-xbee-3/
-"Eardatek Smart Knob",Eardatek,ERS-10TZBVK-AA,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/eardatek-smart-knob/
 "Ebyte CC2531 ZigBee USB Wireless Module",Ebyte,E18-2G4U04B,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/ebyte-cc2531-zigbee-usb-wireless-module/
-"Ebyte CC2530 2.4GHz Zigbee SMD Wireless Module",Ebyte,E18-MS1-PCB,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/ebyte-cc2530-24ghz-zigbee-smd-wireless-module/
-"Ebyte CC2530 PA 2.4GHz 100mW Zigbee SMD Wireless Module",Ebyte,E18-MS1PA-PCB,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/ebyte-cc2530-pa-24ghz-100mw-zigbee-smd-wireless-module/
-"Ecolink Door/Window Contact Sensor",Ecolink,4655BC0-R,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/ecolink-doorwindow-contact-sensor/
 "Ecolink Z-Wave Plus Garage Door Tilt Sensor",Ecolink,TILT-ZWAVE2.5-ECO,Sensor,Z-Wave,1,Supported,https://www.domotics.info/smart-home/ecolink-z-wave-plus-garage-door-tilt-sensor/
-"Enbrighten In-Wall Toggle Switch",Enbrighten,43076,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-in-wall-toggle-switch/
 "Enbrighten In-Wall Dimmer",Enbrighten,43080,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-in-wall-dimmer/
-"Enbrighten In-Wall Dimmer 43082",Enbrighten,43082,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-in-wall-dimmer-43082/
-"Enbrighten In-Wall Toggle Switch 43084",Enbrighten,43084,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-in-wall-toggle-switch-43084/
-"Enbrighten In-Wall Dimmer 43090",Enbrighten,43090,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-in-wall-dimmer-43090/
-"Enbrighten Plug-In Switch with Dual Controlled Outlets",Enbrighten,43094,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-plug-in-switch-with-dual-controlled-outlets/
-"Enbrighten Outdoor Smart Switch",Enbrighten,43100,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-outdoor-smart-switch/
-"Enbrighten Tamper-Resistant Outlet",Enbrighten,43102,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/enbrighten-tamper-resistant-outlet/
 "Eve Door and Window Matter 2-Pack",Eve,EveDoorWindowMatter2,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/eve-door-and-window-matter-2-pack/
 "Eve Energy Matter",Eve,EveEnergyMatter,Plug,Thread,1,Supported,https://www.domotics.info/smart-home/eve-energy-matter/
 "Eve Energy Outlet Matter",Eve,EveEnergyOutlet,Plug,Thread,1,Supported,https://www.domotics.info/smart-home/eve-energy-outlet-matter/
 "Eve Motion Matter",Eve,EveMotionMatter,Sensor,Thread,1,Supported,https://www.domotics.info/smart-home/eve-motion-matter/
-"GE Plug-in Smart Dimmer",GE,45852GE,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/ge-plug-in-smart-dimmer/
-"GE In-Wall Smart Switch",GE,45856GE,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/ge-in-wall-smart-switch/
-"GE Link A19 Daylight Bulb",GE,PQC19-DY01,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ge-link-a19-daylight-bulb/
-"GE Link A19 Soft White Bulb",GE,PSB19-SW27,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ge-link-a19-soft-white-bulb/
-"GE Link BR30 Soft White Bulb",GE,PSB30-SW27,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ge-link-br30-soft-white-bulb/
-"Generic CC2530 UART Module",Generic,CC2530,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/generic-cc2530-uart-module/
 "Generic Tuya WiFi Plug",Generic,TuyaPlug,Plug,WiFi,0,Partial,https://www.domotics.info/smart-home/generic-tuya-wifi-plug/
 "Giderwel RGBCCT LED Controller",Giderwel,C05Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/giderwel-rgbcct-led-controller/
-"Gledopto 4W Dual White And Color Candle Bulb",Gledopto,GL-B-001Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-4w-dual-white-and-color-candle-bulb/
-"Gledopto 6W Dual White And Color LED Bulb",Gledopto,GL-B-007Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-6w-dual-white-and-color-led-bulb/
-"Gledopto 6W Dual White And Color Bulb Plus",Gledopto,GL-B-007ZS,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-6w-dual-white-and-color-bulb-plus/
-"Gledopto 12W RGB+Dual White LED Bulb",Gledopto,GL-B-008Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-12w-rgbdual-white-led-bulb/
-"Gledopto 12W Dual White and Color LED Bulb Plus",Gledopto,GL-B-008ZS,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-12w-dual-white-and-color-led-bulb-plus/
-"Gledopto USB Mini LED controller RGB+CCT",Gledopto,GL-C-001MC,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-usb-mini-led-controller-rgbcct/
-"Gledopto RGBW LED Controller",Gledopto,GL-C-007,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-rgbw-led-controller/
 "Gledopto RGBW LED Controller Plus",Gledopto,GL-C-007S,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-rgbw-led-controller-plus/
 "Gledopto RGB+CCT LED Controller",Gledopto,GL-C-008,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-rgbcct-led-controller/
 "Gledopto RGB+CCT LED Controller Plus",Gledopto,GL-C-008S,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-rgbcct-led-controller-plus/
-"Gledopto 6W Downlight Dual White and Color",Gledopto,GL-D-003Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-6w-downlight-dual-white-and-color/
-"Gledopto 6W Dual White and Color LED Downlight Plus",Gledopto,GL-D-003ZS,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-6w-dual-white-and-color-led-downlight-plus/
-"Gledopto 9W Downlight Dual White and Color",Gledopto,GL-D-004Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-9w-downlight-dual-white-and-color/
-"Gledopto 9W Dual White and Color LED Downlight Plus",Gledopto,GL-D-004ZS,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-9w-dual-white-and-color-led-downlight-plus/
-"Gledopto 12W Dual White and Color LED Downlight",Gledopto,GL-D-005Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-12w-dual-white-and-color-led-downlight/
-"Gledopto 6W Anti-Glare Downlight Dual White and Color Pro",Gledopto,GL-D-006P,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-6w-anti-glare-downlight-dual-white-and-color-pro/
-"Gledopto 12W Anti-Glare Downlight Dual White and Color Pro",Gledopto,GL-D-007P,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-12w-anti-glare-downlight-dual-white-and-color-pro/
-"Gledopto 10W RGB+CCT Flood Light",Gledopto,GL-FL-004TZ,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-10w-rgbcct-flood-light/
-"Gledopto 30W RGB+CCT Flood Light",Gledopto,GL-FL-005TZ,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-30w-rgbcct-flood-light/
-"Gledopto 12W Dual White and Color Garden Lamp",Gledopto,GL-G-001Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-12w-dual-white-and-color-garden-lamp/
-"Gledopto 7W Dual White and Color Garden Light Pro",Gledopto,GL-G-002P,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-7w-dual-white-and-color-garden-light-pro/
-"Gledopto 9W Dual White and Color Garden Lamp",Gledopto,GL-G-007Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-9w-dual-white-and-color-garden-lamp/
-"Gledopto Zigbee-RF Bridge",Gledopto,GL-H-001,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-zigbee-rf-bridge/
-"Gledopto Pro Light Bar",Gledopto,GL-LB-001P,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-pro-light-bar/
-"Gledopto 4W MR16 Dual White and Color 30°",Gledopto,GL-S-004Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-4w-mr16-dual-white-and-color-30/
-"Gledopto 4W MR16 Dual White and Color 120°",Gledopto,GL-S-005Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-4w-mr16-dual-white-and-color-120/
-"Gledopto 5W GU10 Dual White And Color Spotlight",Gledopto,GL-S-007Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-5w-gu10-dual-white-and-color-spotlight/
-"Gledopto 5W PAR16 Dual White and Color LED",Gledopto,GL-S-008Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-5w-par16-dual-white-and-color-led/
 "Gledopto Triac AC Dimmer",Gledopto,GL-SD-001,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/gledopto-triac-ac-dimmer/
 "Google Nest Learning Thermostat 4th Gen",Google,NestLearning4,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/google-nest-learning-thermostat-4th-gen/
 "Google Nest Thermostat",Google,NestThermostat,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/google-nest-thermostat/
 "Govee Matter A19 1000 lm 2-Pack",Govee,GoveeMatterA19-2,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/govee-matter-a19-1000-lm-2-pack/
-"HALO 4"" Retrofit Baffle-Trim LED Module",HALO,1745730V7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/halo-4-retrofit-baffle-trim-led-module/
-"HEIMAN Combustible gas sensor",HEIMAN,HS3CG,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/heiman-combustible-gas-sensor/
-"Hampton Bay 12 in. Round CCT Ceiling Light","Hampton Bay",54668161,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/hampton-bay-12-in-round-cct-ceiling-light/
-"Hampton Bay White Ceiling Fan Premier Remote Control","Hampton Bay",99432,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/hampton-bay-white-ceiling-fan-premier-remote-control/
-"Heiman Water Leakage Sensor",Heiman,HS1WL,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/heiman-water-leakage-sensor/
-"Heiman Sound and Flash Siren",Heiman,HS2WD,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/heiman-sound-and-flash-siren/
-"HiLADUO Motorized Zebra Blinds",HiLADUO," ",Cover,Zigbee,1,Supported,https://www.domotics.info/smart-home/hiladuo-motorized-zebra-blinds/
-"Hibro Zigbee Smart Plug Outlet",Hibro,B07SPXSGZB,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/hibro-zigbee-smart-plug-outlet/
 "Hive Window or Door Sensor",Hive,DWS003,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/hive-window-or-door-sensor/
-"Hive Active Light Cool to Warm White E26 Bulb",Hive,HV-GSCXZB269,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/hive-active-light-cool-to-warm-white-e26-bulb/
-"Hive Alarm Keypad",Hive,KEYPAD001,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/hive-alarm-keypad/
 "Home Assistant Green","Home Assistant",HAGreen,Hub,Ethernet,1,Supported,https://www.domotics.info/smart-home/home-assistant-green/
 "Home Assistant Connect ZBT-2","Home Assistant",ZBT-2,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/home-assistant-connect-zbt-2/
 "Home Assistant Connect ZWA-2","Home Assistant",ZWA-2,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/home-assistant-connect-zwa-2/
 "Honeywell Home T5 Smart Thermostat",Honeywell,RTH8800WF2022,Thermostat,WiFi,0,"Cloud only",https://www.domotics.info/smart-home/honeywell-home-t5-smart-thermostat/
 "Honeywell T6 Pro Z-Wave",Honeywell,TH6320ZW2003,Thermostat,Z-Wave,1,Supported,https://www.domotics.info/smart-home/honeywell-t6-pro-z-wave/
-"IKEA Tradfri Motion Sensor",IKEA,E1525,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-motion-sensor/
-"IKEA Tradfri Control Outlet",IKEA,E1603,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-control-outlet/
-"IKEA Symfonisk Sound Controller",IKEA,E1744,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-symfonisk-sound-controller/
-"IKEA Tradfri Remote Control",IKEA,E1810,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-remote-control/
-"IKEA Tradfri LED Driver for Wireless Control 10 W",IKEA,ICPSHC24-10NA-IL-1,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-driver-for-wireless-control-10-w/
-"IKEA Tradfri Wireless Dimmer",IKEA,ICTC-G-1,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-wireless-dimmer/
-"IKEA Tradfri LED bulb E12 400 lumen, dimmable, white spectrum, opal white",IKEA,LED1536G5,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-bulb-e12-400-lumen-dimmable-white-spectrum-opal-white/
-"IKEA Tradfri LED bulb GU10 400lm, dimmable white spectrum",IKEA,LED1537R6,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-bulb-gu10-400lm-dimmable-white-spectrum/
-"IKEA Tradfri LED bulb E26 600lm, dimmable color and white spectrum opal",IKEA,LED1624G9,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-bulb-e26-600lm-dimmable-color-and-white-spectrum-opal/
-"IKEA Tradfri LED bulb E12 400 lumen, wireless dimmable warm white, chandelier opal",IKEA,LED1649C5,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-bulb-e12-400-lumen-wireless-dimmable-warm-white-chandelier-opal/
-"IKEA Tradfri LED bulb GU10 400 lumen, dimmable warm white",IKEA,LED1650R5,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-led-bulb-gu10-400-lumen-dimmable-warm-white/
 "IKEA Tradfri Smart Plug",IKEA,TradfriPlug,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/ikea-tradfri-smart-plug/
-"Innr Dimmable White Bulb E26",Innr,"AE 260",Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-dimmable-white-bulb-e26/
-"Innr RGBW Colour E26 Bulb",Innr,"AE 280",Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-rgbw-colour-e26-bulb/
-"Innr Dimmable Warm White BR30 E26 Bulb",Innr,"BE 220",Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-dimmable-warm-white-br30-e26-bulb/
 "Innr Outdoor Smart Pedestal Light",Innr,"OPL 130 C",Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-outdoor-smart-pedestal-light/
-"Innr RGBW Bulb Colour E27",Innr,"RB 185 C",Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-rgbw-bulb-colour-e27/
-"Innr Smart Plug US",Innr,"SP 224",Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-smart-plug-us/
-"Innr Smart Plug US SP 234",Innr,"SP 234",Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/innr-smart-plug-us-sp-234/
 "Inovelli Blue Series 2-1",Inovelli,Blue2-1,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/inovelli-blue-series-2-1/
 "Inovelli White Series Matter Dimmer",Inovelli,InovelliWhiteDimmer,Dimmer,Thread,1,Supported,https://www.domotics.info/smart-home/inovelli-white-series-matter-dimmer/
 "Inovelli White Series On-Off Switch",Inovelli,InovelliWhiteSwitch,Switch,Thread,1,Supported,https://www.domotics.info/smart-home/inovelli-white-series-on-off-switch/
 "Inovelli Red Series 2-1 Z-Wave",Inovelli,VZW31-SN,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/inovelli-red-series-2-1-z-wave/
-"Iris Smart Plug",Iris,3210-L,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/iris-smart-plug/
-"Iris Motion and Temperature Sensor",Iris,3326-L,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/iris-motion-and-temperature-sensor/
-"Jiawen 9W RGBW 750lm E27 Bulb",Jiawen,K2RGBW01,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/jiawen-9w-rgbw-750lm-e27-bulb/
-"Keen Home Temp Sensor","Keen Home",KHTS,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/keen-home-temp-sensor/
-"Keen Home Smart Vent","Keen Home",SV01,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/keen-home-smart-vent/
-"Keen Home Smart Vent SV02","Keen Home",SV02,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/keen-home-smart-vent-sv02/
-"Konke Motion Sensor",Konke,KPBS,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/konke-motion-sensor/
-"Konke Entry Sensor",Konke,KPDR,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/konke-entry-sensor/
-"Konke Temp-Humidity Sensor",Konke,KPFT,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/konke-temp-humidity-sensor/
-"Konke Multi-function Button",Konke,KPKEY,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/konke-multi-function-button/
-"Kwikset 910 SmartCode Electronic Deadbolt",Kwikset,910,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/kwikset-910-smartcode-electronic-deadbolt/
-"Kwikset Convert Smart Lock Conversion Kit",Kwikset,914C,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/kwikset-convert-smart-lock-conversion-kit/
-"Kwikset SmartCode Traditional Electronic Deadbolt",Kwikset,914TRL,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/kwikset-smartcode-traditional-electronic-deadbolt/
-"Kwikset SmartCode Traditional Electronic Deadbolt 916TRL ZB",Kwikset,"916TRL ZB",Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/kwikset-smartcode-traditional-electronic-deadbolt-916trl-zb/
 "Kwikset HomeConnect 620 Z-Wave LR",Kwikset,HC620-ZWLR,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/kwikset-homeconnect-620-z-wave-lr/
 "Kwikset HomeConnect 918 Z-Wave LR",Kwikset,HC918-ZWLR,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/kwikset-homeconnect-918-z-wave-lr/
-"LUX KONOz thermostat",LUX,KN-Z-WH1-B04,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/lux-konoz-thermostat/
-"LeakSmart Leak & Temperature Sensor",LeakSmart,8850600,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/leaksmart-leak-temperature-sensor/
-"Ledvance Smart+ Tibea Tunable White Lamp 22W E27",Ledvance,4058075168572,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ledvance-smart-tibea-tunable-white-lamp-22w-e27/
-"Ledvance Smart+ Classic Multicolour A60 9W E27",Ledvance,4058075208391,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/ledvance-smart-classic-multicolour-a60-9w-e27/
 "Ledvance Sylvania Smart+ ZigBee Dimmable Edge-Lit Panel, White",Ledvance,74746,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/ledvance-sylvania-smart-zigbee-dimmable-edge-lit-panel-white/
-"Legrand radiant Wireless Smart Dimmer with Netatmo",Legrand,WNRL63WH,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/legrand-radiant-wireless-smart-dimmer-with-netatmo/
 "Leviton Decora D315S Matter Switch",Leviton,D315S-1RW,Switch,WiFi,1,Supported,https://www.domotics.info/smart-home/leviton-decora-d315s-matter-switch/
-"Leviton Indoor Decora Plug-in Outlet",Leviton,DG15A-1BW,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-indoor-decora-plug-in-outlet/
-"Leviton Decora Zigbee 3.0 15A Switch",Leviton,DG15S-1BW,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-decora-zigbee-30-15a-switch/
 "Leviton Decora Plug-In Dimmer",Leviton,DG3HL-1BW,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-decora-plug-in-dimmer/
-"Leviton Decora Dimmer 600W",Leviton,DG6HD-1BW,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-decora-dimmer-600w/
-"Leviton Lumina RF 15A Switch",Leviton,DL15S-1BZ,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-lumina-rf-15a-switch/
-"Leviton Omnistat2 Multistage & Heat Pump with Humidity Control Thermostat",Leviton,RC-2000WH,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/leviton-omnistat2-multistage-heat-pump-with-humidity-control-thermostat/
 "Leviton Decora Z-Wave 800 Switch",Leviton,ZW15S-1RW,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/leviton-decora-z-wave-800-switch/
 "Leviton Decora Z-Wave 800 Dimmer",Leviton,ZW6HD-1RW,Dimmer,Z-Wave,1,Supported,https://www.domotics.info/smart-home/leviton-decora-z-wave-800-dimmer/
 "Linptech Human Presence and Illuminance Sensor 24Ghz",Linptech,ES1,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/linptech-human-presence-and-illuminance-sensor-24ghz/
 "Lutron Caseta Smart Hub",Lutron,CasetaHub,Hub,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-smart-hub/
 "Lutron Caseta Dimmer",Lutron,CasetaPD,Dimmer,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-dimmer/
-"Lutron Connected Bulb Remote",Lutron,LZL4BWHL01,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/lutron-connected-bulb-remote/
 "Lutron Caseta Pico Remote Wall Kit",Lutron,PJ2-WALL-WH-L01,Switch,ClearConnect,1,Supported,https://www.domotics.info/smart-home/lutron-caseta-pico-remote-wall-kit/
 "Lutron Aurora Smart Bulb Dimmer",Lutron,Z3-1BRL,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/lutron-aurora-smart-bulb-dimmer/
 "Meross Matter Smart Plug Mini",Meross,MerossMatterMini,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/meross-matter-smart-plug-mini/
 "Meross Matter Smart Thermostat",Meross,MerossMatterThermostat,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/meross-matter-smart-thermostat/
-"MiBoxer Dual White LED Controller (Zigbee 3.0)",MiBoxer,FUT035Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/miboxer-dual-white-led-controller-zigbee-30/
-"MiBoxer RGB+CCT LED Controller (Zigbee 3.0)",MiBoxer,FUT039Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/miboxer-rgbcct-led-controller-zigbee-30/
 "Minoston MP31ZP 800 Series Plug",Minoston,MP31ZP,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/minoston-mp31zp-800-series-plug/
-"Moes Window Door Gate Sensor Detector",Moes,ZB-XGM,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/moes-window-door-gate-sensor-detector/
-"Moes Dual USB Plug",Moes,ZK-xx-2U,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/moes-dual-usb-plug/
-"Nanoleaf Smart Ivy E27 Bulb",Nanoleaf,NL08-0800,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/nanoleaf-smart-ivy-e27-bulb/
 "Nanoleaf Essentials Matter A19 2-Pack",Nanoleaf,NanoleafEssentialsWiFi,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/nanoleaf-essentials-matter-a19-2-pack/
-"Nortek GoControl QuickStick Combo",Nortek,HUSBZB-1,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/nortek-gocontrol-quickstick-combo/
-"Nyce Door Hinge Sensor",Nyce,NCZ-3010-HA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/nyce-door-hinge-sensor/
-"Nyce Door/Window Sensor",Nyce,NCZ-3011-HA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/nyce-doorwindow-sensor/
-"Nyce Motion Sensor",Nyce,NCZ-3041-HA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/nyce-motion-sensor/
-"Nyce Ceiling Motion Sensor",Nyce,NCZ-3043-HA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/nyce-ceiling-motion-sensor/
-"Nyce Curtain Motion Sensor",Nyce,NCZ-3045-HA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/nyce-curtain-motion-sensor/
-"OSRAM Lightify RT5/6 LED RGBW Downlight Recessed Kit",OSRAM,73741,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/osram-lightify-rt56-led-rgbw-downlight-recessed-kit/
 "OSRAM Smart+ Candle E14 Tunable White",OSRAM,AC08562,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/osram-smart-candle-e14-tunable-white/
-"Orvibo Smart Switch - US",Orvibo,T10W1ZW-1UO,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/orvibo-smart-switch-us/
-"PEQ Motion Sensor",PEQ,3305-P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/peq-motion-sensor/
-"PeQ Door and Window Sensor",PeQ,3300-P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/peq-door-and-window-sensor/
-"Philips Hue Inara Outdoor wall light",Philips,1734430V0,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-inara-outdoor-wall-light/
 "Philips Hue Lily Outdoor Spot Light Ext. US",Philips,1741730V7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lily-outdoor-spot-light-ext-us/
 "Philips Hue Discover Outdoor Floodlight RGBCCT",Philips,1743530P7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-discover-outdoor-floodlight-rgbcct/
-"Philips Hue Welcome Outdoor Floodlight",Philips,1743630P7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-welcome-outdoor-floodlight/
 "Philips Hue Econic Outdoor Wall Light US (Down Lantern)",Philips,1744030V7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-econic-outdoor-wall-light-us-down-lantern/
 "Philips Hue Lily XL Outdoor Spot Light",Philips,1746230V7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lily-xl-outdoor-spot-light/
 "Philips Hue Lily Outdoor Spot Light US",Philips,1746730V7,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lily-outdoor-spot-light-us/
-"Philips Hue Signe Floor Light (Aluminum)",Philips,4080248U9,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-signe-floor-light-aluminum/
 "Philips Hue Signe Gradient Floor Lamp (Black)",Philips,915005987601,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-signe-gradient-floor-lamp-black/
-"Philips Hue Tap Switch",Philips,9290011152X,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-tap-switch/
 "Philips Hue Bloom Table Lamp w/ Bluetooth (White) US",Philips,929002376501,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bloom-table-lamp-w-bluetooth-white-us/
-"Philips Hue Play Gradient Lightstrip for PC",Philips,929003498601,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-play-gradient-lightstrip-for-pc/
 "Philips Hue White A19",Philips,HueA19,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-a19/
 "Philips Hue Bridge",Philips,HueBridge,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bridge/
 "Philips Hue Bridge Pro",Philips,HueBridgePro,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bridge-pro/
@@ -242,65 +88,14 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "Philips Hue Outdoor Motion Sensor",Philips,HueOutdoorMotion,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-outdoor-motion-sensor/
 "Philips Hue Solo Lightstrip 16 ft",Philips,HueSoloLightstrip16,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-solo-lightstrip-16-ft/
 "Philips Hue White Ambiance A19 1100 lm 2-Pack",Philips,HueWhiteAmbianceA19-1100-2,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-a19-1100-lm-2-pack/
-"Philips Hue White and Color Ambiance E26 1600lm",Philips,LCA009,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-e26-1600lm/
-"Philips Hue White and Color Ambiance Downlight 4 inch",Philips,LCD006,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-downlight-4-inch/
-"Philips Hue White and Color Ambiance E12 Candle w/ BT",Philips,LCE001,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-e12-candle-w-bt/
-"Philips Hue Calla Outdoor Pedestal Light RGBCCT",Philips,LCF001,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-calla-outdoor-pedestal-light-rgbcct/
 "Philips Hue Lightstrip Outdoor 2m",Philips,LCL002,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lightstrip-outdoor-2m/
-"Philips Hue Flourish Pendant Light RGBCCT",Philips,LCP003,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-flourish-pendant-light-rgbcct/
-"Philips Hue Lily Outdoor Spot Light RGBCCT",Philips,LCS001,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lily-outdoor-spot-light-rgbcct/
-"Philips Hue White and Color BR30 (1st Gen)",Philips,LCT002,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-br30-1st-gen/
-"Philips Hue White and Color Ambiance Spot GU10",Philips,LCT003,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-spot-gu10/
-"Philips Hue White and Color Ambiance A19 E26 (Gen 2)",Philips,LCT007,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-a19-e26-gen-2/
-"Philips Hue White and Color Ambiance BR30 Richer Colors",Philips,LCT011,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-br30-richer-colors/
 "Philips Hue White and Color Ambiance Candle E12",Philips,LCT012,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-candle-e12/
-"Philips Hue White and Color Ambiance A19 E26",Philips,LCT014,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-and-color-ambiance-a19-e26/
 "Philips Hue Signe Table Lamp",Philips,LCT020,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-signe-table-lamp/
-"Philips Hue Bloom Table Lamp",Philips,LLC012,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-bloom-table-lamp/
-"Philips Hue Go Portable Light",Philips,LLC020,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-go-portable-light/
-"Philips Hue Smart Plug EU",Philips,LOM001,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-smart-plug-eu/
-"Philips Hue Smart Plug US",Philips,LOM004,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-smart-plug-us/
 "Philips Hue White Ambiance A19 E26 Bluetooth",Philips,LTA002,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-a19-e26-bluetooth/
-"Philips Hue White Ambiance 800 E26",Philips,LTA008,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-800-e26/
-"Philips Hue White Ambiance BR30 with Bluetooth",Philips,LTB002,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-br30-with-bluetooth/
-"Philips Hue Fair Ceiling Light",Philips,LTC002,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-fair-ceiling-light/
-"Philips Hue Adore Bathroom Ceiling Light",Philips,LTC021,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-adore-bathroom-ceiling-light/
-"Philips Hue White Ambiance Dimmable LED Smart Retrofit Recessed 5/6” Downlight",Philips,LTD005,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-dimmable-led-smart-retrofit-recessed-56-downlight/
-"Philips Hue Downlight 4 inch",Philips,LTD009,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-downlight-4-inch/
-"Philips Hue White Ambiance GU10 w/ BT",Philips,LTG001,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-gu10-w-bt/
-"Philips Hue Being Pendant Light",Philips,LTP008,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-being-pendant-light/
 "Philips Hue White Ambiance E26 ST19 Filament Bulb",Philips,LTV004,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-e26-st19-filament-bulb/
-"Philips Hue White Ambiance BR30 680lm WW Bulb",Philips,LTW011,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-ambiance-br30-680lm-ww-bulb/
-"Philips Hue White A19 E26 Bluetooth",Philips,LWA003,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-a19-e26-bluetooth/
-"Philips Hue White Filament Bulb A19 E26 Bluetooth",Philips,LWA005,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-filament-bulb-a19-e26-bluetooth/
-"Philips Hue White Bulb A19 E26 with Bluetooth",Philips,LWA007,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-bulb-a19-e26-with-bluetooth/
 "Philips Hue White 1100 A19 E26 75 W",Philips,LWA019,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-1100-a19-e26-75-w/
-"Philips Hue Lux Extension 9W Dimmable A19 White Bulb",Philips,LWB004,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lux-extension-9w-dimmable-a19-white-bulb/
 "Philips Hue White A19 E26",Philips,LWB014,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-a19-e26/
-"Philips Hue White PAR38 Outdoor",Philips,LWB015,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-par38-outdoor/
-"Philips Hue White BR30",Philips,LWB022,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-br30/
-"Philips Hue White E12 with Bluetooth",Philips,LWE001,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-e12-with-bluetooth/
-"Philips Hue White GU10",Philips,LWG001,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-white-gu10/
-"Philips Hue Single Filament Bulb ST19 E26",Philips,LWV002,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-single-filament-bulb-st19-e26/
 "Philips Hue Single Filament Bulb ST19 Edison E26",Philips,LWV006,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-single-filament-bulb-st19-edison-e26/
-"Philips Hue Lucca Outdoor Wall Light",Philips,LWW001,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lucca-outdoor-wall-light/
-"Philips Hue Smart Button",Philips,ROM001,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-smart-button/
-"Philips Hue Dimmer Switch (US)",Philips,RWL020,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-dimmer-switch-us/
-"Philips Hue Motion Sensor",Philips,SML001,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-motion-sensor/
-"Philips Hue Motion Outdoor Sensor",Philips,SML002,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-motion-outdoor-sensor/
-"Philips Hue LightStrip Plus",Philips,['LST002'],Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/philips-hue-lightstrip-plus/
-"Plaid Systems Spruce Soil Moisture Sensor Gen 3","Plaid Systems",PS-SPRZMS-SLP3,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/plaid-systems-spruce-soil-moisture-sensor-gen-3/
-"Quirky Outlink Smart Wall Outlet",Quirky,POTLK-WH02,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/quirky-outlink-smart-wall-outlet/
-"Quirky Tapt Smart Wall Switch",Quirky,PTAPT-WH02,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/quirky-tapt-smart-wall-switch/
-"Quirky Tripper Window/Door Sensor",Quirky,PTRPP-WH02,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/quirky-tripper-windowdoor-sensor/
-"RGB Genie Single Channel LED Controller","RGB Genie",ZB-1026,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-single-channel-led-controller/
-"RGB Genie 3 Zone Color Touch Panel and Dimmer","RGB Genie",ZB-3007,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-3-zone-color-touch-panel-and-dimmer/
-"RGB Genie 3 Scene In-Wall Controller and Dimmer","RGB Genie",ZB-3009,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-3-scene-in-wall-controller-and-dimmer/
-"RGB Genie 5 Zone Remote and Dimmer","RGB Genie",ZB-5001,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-5-zone-remote-and-dimmer/
-"RGB Genie 4 Zone 2 Scene Remote Control","RGB Genie",ZB-5004,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-4-zone-2-scene-remote-control/
-"RGB Genie RGB Remote with 4 Zones and 3 Scenes","RGB Genie",ZB-5028,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-rgb-remote-with-4-zones-and-3-scenes/
-"RGB Genie Micro Remote with single scene recall","RGB Genie",ZB-5121,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-micro-remote-with-single-scene-recall/
-"RGB Genie Color Micro Remote with single scene recall","RGB Genie",ZB-5122,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/rgb-genie-color-micro-remote-with-single-scene-recall/
 "Reolink RLC-510A 2-Pack",Reolink,RLC-510A,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-510a-2-pack/
 "Reolink RLC-520A 2-Pack with Junction Boxes",Reolink,RLC-520A-2JB,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-520a-2-pack-with-junction-boxes/
 "Reolink RLC-810A 2-Pack",Reolink,RLC-810A,Camera,Ethernet,1,Supported,https://www.domotics.info/smart-home/reolink-rlc-810a-2-pack/
@@ -310,26 +105,18 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "SMLIGHT SLZB-06M",SMLIGHT,SLZB-06M,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06m/
 "SMLIGHT SLZB-06P7 U",SMLIGHT,SLZB-06P7U,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06p7-u/
 "SMLIGHT SLZB-06U",SMLIGHT,SLZB-06U,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-06u/
-"SMLIGHT POE Ethernet USB Adapter CC2652P10",SMLIGHT,SLZB-06p10,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-poe-ethernet-usb-adapter-cc2652p10/
-"SMLIGHT POE Ethernet USB Adapter CC2652P SLZB-06p7",SMLIGHT,SLZB-06p7,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-poe-ethernet-usb-adapter-cc2652p-slzb-06p7/
 "SMLIGHT SLZB-07",SMLIGHT,SLZB-07,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-slzb-07/
 "SMLIGHT USB Adapter CC2652P7",SMLIGHT,SLZB-07p7,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/smlight-usb-adapter-cc2652p7/
-"SONOFF Basic ZBR3 Relay",SONOFF,BASICZBR3,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-basic-zbr3-relay/
 "SONOFF Zigbee and Thread Dongle Lite MG21",SONOFF,Dongle-LMG21,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-and-thread-dongle-lite-mg21/
 "SONOFF Z-Wave 800 PoE Dongle Max",SONOFF,Dongle-MZG23,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/sonoff-z-wave-800-poe-dongle-max/
 "SONOFF Zigbee Dongle Plus MG24",SONOFF,Dongle-PMG24,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zigbee-dongle-plus-mg24/
 "SONOFF Z-Wave 800 Dongle Plus",SONOFF,Dongle-PZG23,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/sonoff-z-wave-800-dongle-plus/
 "SONOFF S40 Lite Zigbee Plug",SONOFF,S40ZBTPB,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-s40-lite-zigbee-plug/
-"SONOFF iPlug Series S40 Lite 15A US/JP Plug",SONOFF,"S40ZBTPB Lite",Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-iplug-series-s40-lite-15a-usjp-plug/
 "SONOFF S41s Matter Plug 4-Pack",SONOFF,S41sMatter4,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/sonoff-s41s-matter-plug-4-pack/
 "SONOFF S61s Matter Plug 4-Pack",SONOFF,S61sMatter4,Plug,WiFi,1,Supported,https://www.domotics.info/smart-home/sonoff-s61s-matter-plug-4-pack/
-"SONOFF Wireless Switch",SONOFF,SNZB-01,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-wireless-switch/
 "SONOFF SNZB-02 Temp Sensor",SONOFF,SNZB-02,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02-temp-sensor/
-"SONOFF LCD Temperature Humidity Sensor",SONOFF,SNZB-02D,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-lcd-temperature-humidity-sensor/
 "SONOFF SNZB-02DR2 Display Sensor",SONOFF,SNZB-02DR2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02dr2-display-sensor/
-"SONOFF Temperature and Humidity Sensor",SONOFF,SNZB-02P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-temperature-and-humidity-sensor/
 "SONOFF SNZB-02WD Waterproof Sensor",SONOFF,SNZB-02WD,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-02wd-waterproof-sensor/
-"SONOFF Motion Sensor",SONOFF,SNZB-03,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-motion-sensor/
 "SONOFF SNZB-03P Motion Sensor",SONOFF,SNZB-03P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-03p-motion-sensor/
 "SONOFF SNZB-04PR2 Door Sensor",SONOFF,SNZB-04PR2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-04pr2-door-sensor/
 "SONOFF SNZB-05P Water Leak Sensor",SONOFF,SNZB-05P,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-snzb-05p-water-leak-sensor/
@@ -341,33 +128,19 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "SONOFF SwitchMan 3 Gang 120 Type Wall Switch",SONOFF,ZBM5-3C-120,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-switchman-3-gang-120-type-wall-switch/
 "SONOFF ZBMINI-L2 Switch",SONOFF,ZBMINI-L2,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zbmini-l2-switch/
 "SONOFF ZBMINIR2 Relay",SONOFF,ZBMINIR2,Relay,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-zbminir2-relay/
-"SONOFF Micro USB Plug and Repeater",SONOFF,ZBMicro,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sonoff-micro-usb-plug-and-repeater/
-"Schlage Connected Touchscreen Deadbolt Lock",Schlage,BE468,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/schlage-connected-touchscreen-deadbolt-lock/
 "Schlage Connect BE469ZP Z-Wave",Schlage,BE469ZP-Camelot-SN,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/schlage-connect-be469zp-z-wave/
 "Schlage Encode Deadbolt",Schlage,Encode,Lock,WiFi,0,Supported,https://www.domotics.info/smart-home/schlage-encode-deadbolt/
 "Schlage Encode Plus",Schlage,EncodePlus,Lock,WiFi,0,Supported,https://www.domotics.info/smart-home/schlage-encode-plus/
-"Securifi Peanut Smart Plug",Securifi,PP-WHT-US,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/securifi-peanut-smart-plug/
-"Securifi Almond Click",Securifi,SC1,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/securifi-almond-click/
-"Sengled Soft White A19 Bulb",Sengled,E11-G13,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-soft-white-a19-bulb/
 "Sengled Element Extra Bright Soft White A19 Bulb",Sengled,E11-N13,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-element-extra-bright-soft-white-a19-bulb/
 "Sengled Element Extra Bright Daylight A19 Bulb",Sengled,E11-N14,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-element-extra-bright-daylight-a19-bulb/
-"Sengled Multicolor A19 Bulb",Sengled,E11-N1EA,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-multicolor-a19-bulb/
 "Sengled ST19 Amber Vintage Edison E26 Bulb",Sengled,E11-N1G,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-st19-amber-vintage-edison-e26-bulb/
 "Sengled Soft White BR30 Bulb",Sengled,E12-N14,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-soft-white-br30-bulb/
-"Sengled Soft White BR30 Bulb E12-N1E",Sengled,E12-N1E,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-soft-white-br30-bulb-e12-n1e/
-"Sengled Smart Plug 15A",Sengled,E1C-NB6,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-smart-plug-15a/
 "Sengled Smart Plug with Power Monitoring",Sengled,E1C-NB7,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-smart-plug-with-power-monitoring/
-"Sengled Smart Door & Window Sensor",Sengled,E1D-G73,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-smart-door-window-sensor/
-"Sengled Multicolor Candle Bulb E12",Sengled,E1F-N5E,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-multicolor-candle-bulb-e12/
-"Sengled Filament Candle Bulb E12",Sengled,E1F-N9G,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-filament-candle-bulb-e12/
 "Sengled Multicolor Light Strip 2M",Sengled,E1G-G8E,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-multicolor-light-strip-2m/
 "Sengled Zigbee Soft White A19 4-Pack",Sengled,SengledSoftWhiteA19-4,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-zigbee-soft-white-a19-4-pack/
 "Sengled Element Plus A19 Bulb",Sengled,Z01-A19NAE26,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sengled-element-plus-a19-bulb/
 "Sensibo Air Pro",Sensibo,SensiboAirPro,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/sensibo-air-pro/
 "Sensibo Sky",Sensibo,SensiboSky,Thermostat,WiFi,0,Supported,https://www.domotics.info/smart-home/sensibo-sky/
-"Sercomm Door/Window Sensor",Sercomm,SZ-DWS08,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sercomm-doorwindow-sensor/
-"Sercomm Flood Sensor",Sercomm,SZ-WTD02N,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sercomm-flood-sensor/
-"Sercomm Door/Window sensor XHS2-SE",Sercomm,XHS2-SE,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sercomm-doorwindow-sensor-xhs2-se/
 "Shelly 1 Mini Gen4 2-Pack",Shelly,Shelly1MiniGen4-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1-mini-gen4-2-pack/
 "Shelly 1PM Gen3",Shelly,Shelly1PMGen3,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1pm-gen3/
 "Shelly 1PM Mini Gen3 2-Pack",Shelly,Shelly1PMMiniGen3-2,Relay,WiFi,1,Supported,https://www.domotics.info/smart-home/shelly-1pm-mini-gen3-2-pack/
@@ -380,57 +153,9 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "Shelly Pro 2PM",Shelly,ShellyPro2PM,Relay,Ethernet,1,Supported,https://www.domotics.info/smart-home/shelly-pro-2pm/
 "Shelly Pro 4PM",Shelly,ShellyPro4PM,Relay,Ethernet,1,Supported,https://www.domotics.info/smart-home/shelly-pro-4pm/
 "Shelly Z-Wave Plug US LR",Shelly,ShellyZWavePlugUS,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/shelly-z-wave-plug-us-lr/
-"Sinope Smart dimmer 600 W",Sinope,DM2500ZB,Dimmer,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-dimmer-600-w/
-"Sinope Tank Level Monitor",Sinope,LM4110-ZB,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-tank-level-monitor/
-"Sinope Smart Electrical Load Controller 50A",Sinope,RM3250ZB,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-electrical-load-controller-50a/
-"Sinope Smart Plug US",Sinope,SP2600ZB,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-plug-us/
-"Sinope Smart Light Switch 1800W",Sinope,SW2500ZB,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-light-switch-1800w/
-"Sinope Smart thermostat for electric heating 3000 W / 4000 W",Sinope,TH1123ZB,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-thermostat-for-electric-heating-3000-w-4000-w/
-"Sinope Smart thermostat for electric heating 3000 W / 4000 W TH1124ZB",Sinope,TH1124ZB,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-thermostat-for-electric-heating-3000-w-4000-w-th1124zb/
-"Sinope Smart Floor Heating Thermostat 3600 W",Sinope,TH1300ZB,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-floor-heating-thermostat-3600-w/
-"Sinope Low Voltage Smart Thermostat 24 Vac",Sinope,TH1400ZB,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-low-voltage-smart-thermostat-24-vac/
-"Sinope Smart Double-Pole Thermostat for Electric Heating 3600W",Sinope,TH1500ZB,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/sinope-smart-double-pole-thermostat-for-electric-heating-3600w/
-"SmartThings Motion Sensor (2015 model)",SmartThings,F-IRM-US-2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-motion-sensor-2015-model/
-"SmartThings Outlet",SmartThings,F-OUT-US-2,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-outlet/
-"SmartThings Multipurpose Sensor (2015)",SmartThings,F-SS-MULT-001,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-multipurpose-sensor-2015/
-"SmartThings ADT Water Leak Detector",SmartThings,F-WTR-UK-V2,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-adt-water-leak-detector/
-"SmartThings Smart Bulb (2019)",SmartThings,GP-LBU019BBAWU,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-smart-bulb-2019/
-"SmartThings Button",SmartThings,IM6001-BTP01,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-button/
-"SmartThings Multipurpose Sensor (2018 model)",SmartThings,IM6001-MPP01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-multipurpose-sensor-2018-model/
-"SmartThings Motion Sensor (2018 model)",SmartThings,IM6001-MTP01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-motion-sensor-2018-model/
-"SmartThings Outlet US",SmartThings,IM6001-OTP05,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-outlet-us/
-"SmartThings Water Leak Sensor (2018 model)",SmartThings,IM6001-WLP01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-water-leak-sensor-2018-model/
-"SmartThings Motion Sensor (2017 model)",SmartThings,STS-IRM-251,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-motion-sensor-2017-model/
-"SmartThings Arrival Sensor",SmartThings,STS-PRS-251,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-arrival-sensor/
-"SmartThings Water Leak Sensor (2016 model)",SmartThings,STS-WTR-250,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartthings-water-leak-sensor-2016-model/
-"Smartenit Wireless Metering 30A Dual-Load Switch / Controller",Smartenit,4040B,Switch,Zigbee,1,Supported,https://www.domotics.info/smart-home/smartenit-wireless-metering-30a-dual-load-switch-controller/
-"Stelpro Maestro Smart Thermostat",Stelpro,SMT402,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/stelpro-maestro-smart-thermostat/
-"Stelpro KI Electronic Thermostat",Stelpro,STZB402,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/stelpro-ki-electronic-thermostat/
-"Swann Key Fob Remote Control",Swann,SWO-KEF1PA,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/swann-key-fob-remote-control/
-"Swann Motion and Temperature Sensor",Swann,SWO-MOS1PA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/swann-motion-and-temperature-sensor/
-"Swann Window/Door Sensor Alarm",Swann,SWO-WDS1PA,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/swann-windowdoor-sensor-alarm/
-"Sylvania BR30 Dimmable Bulb",Sylvania,484719,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-br30-dimmable-bulb/
-"Sylvania Lightify Smart Switch 8 Functions / 4 Buttons",Sylvania,70499,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-lightify-smart-switch-8-functions-4-buttons/
 "Sylvania Lightify Under Cabinet Adjustable White Convertible Lamp 24",Sylvania,71150,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-lightify-under-cabinet-adjustable-white-convertible-lamp-24/
-"Sylvania Smart+ Adjustable White A19 Bulb",Sylvania,71831,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-a19-bulb/
-"Sylvania Smart+ 15"" Flush Mount Adjustable White Edge-Lit Fixture",Sylvania,72567,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-15-flush-mount-adjustable-white-edge-lit-fixture/
-"Sylvania Smart+ Adjustable White Edge-Lit Under Cabinet Light",Sylvania,72569,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-edge-lit-under-cabinet-light/
-"Sylvania Smart+ Indoor Smart Plug",Sylvania,72922-A,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-indoor-smart-plug/
 "Sylvania Smart+ Full Color A19 Bulb",Sylvania,73693,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-full-color-a19-bulb/
-"Sylvania Smart+ Adjustable White BR30 Bulb",Sylvania,73739,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-br30-bulb/
-"Sylvania Smart+ Adjustable White BR30 Bulb 73740",Sylvania,73740,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-br30-bulb-73740/
 "Sylvania Smart+ Adjustable White RT 5/6 Recessed Lighting Kit",Sylvania,73742,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-rt-56-recessed-lighting-kit/
-"Sylvania Lightify Smart Dimming Switch",Sylvania,73743,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-lightify-smart-dimming-switch/
-"Sylvania Smart+ Flex XL RGBW strip",Sylvania,73773,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-flex-xl-rgbw-strip/
-"Sylvania Lightify Soft White Dimmable BR30 Bulb",Sylvania,73807,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-lightify-soft-white-dimmable-br30-bulb/
-"Sylvania Smart+ Soft White PAR38 Reflector Light Bulb",Sylvania,73889,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-soft-white-par38-reflector-light-bulb/
-"Sylvania Smart+ Adjustable White MR16 Bulb",Sylvania,74282,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-adjustable-white-mr16-bulb/
-"Sylvania Smart+ Soft White Dimmable A19 Bulb",Sylvania,74283,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-soft-white-dimmable-a19-bulb/
-"Sylvania Smart+ Contact and Temperature Sensor",Sylvania,74388,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-contact-and-temperature-sensor/
-"Sylvania Smart+ PAR38 Soft White Lamop",Sylvania,74580,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-par38-soft-white-lamop/
-"Sylvania Smart+ Soft White Dimmable A19 Bulb 74696",Sylvania,74696,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-soft-white-dimmable-a19-bulb-74696/
-"Sylvania Smart+ Outdoor Accent RGB Lighting Kit",Sylvania,75541,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-outdoor-accent-rgb-lighting-kit/
-"Sylvania Smart+ Motion and Temperature Sensor",Sylvania,E21266,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/sylvania-smart-motion-and-temperature-sensor/
 "THIRDREALITY Zigbee Color Bulb ZL1 4-Pack",THIRDREALITY,3RCB01057Z-4,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-color-bulb-zl1-4-pack/
 "THIRDREALITY Zigbee Contact Sensor",THIRDREALITY,3RDS17BZ,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-zigbee-contact-sensor/
 "THIRDREALITY Garage Door Tilt Sensor",THIRDREALITY,3RDTS01056Z,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/thirdreality-garage-door-tilt-sensor/
@@ -450,62 +175,27 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "TP-Link Tapo C200",TP-Link,TapoC200,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c200/
 "TP-Link Tapo C210",TP-Link,TapoC210,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c210/
 "TP-Link Tapo C325WB",TP-Link,TapoC325WB,Camera,WiFi,1,Supported,https://www.domotics.info/smart-home/tp-link-tapo-c325wb/
-"Terncy Door Sensor",Terncy,TERNCY-DC01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/terncy-door-sensor/
-"Terncy Awareness Switch",Terncy,TERNCY-PP01,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/terncy-awareness-switch/
-"Texas Instruments SimpleLink™ CC26x2R wireless MCU LaunchPad™ development kit","Texas Instruments",LAUNCHXL-CC26X2R1,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/texas-instruments-simplelink-cc26x2r-wireless-mcu-launchpad-development-kit/
 "Third Reality Smart Blinds","Third Reality",3RSB015BZ,Cover,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-smart-blinds/
 "Third Reality Smart Button","Third Reality",3RSB22BZ,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-smart-button/
-"Third Reality A19 Smart Light Bulb","Third Reality",3RSL011Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-a19-smart-light-bulb/
-"Third Reality BR30 Smart Light Bulb","Third Reality",3RSL012Z,Bulb,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-br30-smart-light-bulb/
 "Third Reality Multi-function Nightlight, Repeater, Motion and Illuminance sensor","Third Reality",3RSNL02043Z,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-multi-function-nightlight-repeater-motion-and-illuminance-sensor/
 "Third Reality BLE 15A Smart Plug","Third Reality",3RSP015Z,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-ble-15a-smart-plug/
-"Third Reality BLE 15A Smart Plug 3RSP019BZ","Third Reality",3RSP019BZ,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-ble-15a-smart-plug-3rsp019bz/
-"Third Reality Smart Light Switch (Gen 1)","Third Reality",3RSS007Z,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-smart-light-switch-gen-1/
-"Third Reality RealitySwitch Plus","Third Reality",3RSS008Z,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-realityswitch-plus/
-"Third Reality Smart Switch Gen3","Third Reality",3RSS009Z,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-smart-switch-gen3/
 "Third Reality Temperature and Humidity Sensor with LCD Display","Third Reality",3RTHS24BZ,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-temperature-and-humidity-sensor-with-lcd-display/
-"Third Reality Water Leak Sensor","Third Reality",3RWS18BZ,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/third-reality-water-leak-sensor/
-"Treatlife Motion Sensor",Treatlife,MS,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/treatlife-motion-sensor/
 "Tuya Dual White LED Controller",Tuya,C02Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-dual-white-led-controller/
 "Tuya RGB LED Controller",Tuya,C03Z,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-rgb-led-controller/
-"Tuya Smart Air Box",Tuya,RSH-AirBox01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-smart-air-box/
-"Tuya Curved Tempered Glass Wireless Switch 4 Buttons",Tuya,TM-YKQ004,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-curved-tempered-glass-wireless-switch-4-buttons/
-"Tuya SOS Button",Tuya,TS0215A,Remote,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-sos-button/
-"Tuya Human Presence Sensor 5.8GHz",Tuya,YXZBRB58,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-human-presence-sensor-58ghz/
-"Tuya Human Presence and Illuminance Sensor",Tuya,ZG-205Z/B,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-human-presence-and-illuminance-sensor/
-"Tuya Temperature and Humidity Sensor",Tuya,ZXZTH,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-temperature-and-humidity-sensor/
-"Tuya Door/Window Sensor",Tuya,iH-F001,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/tuya-doorwindow-sensor/
 "UEI Comcast Xfinity Pet Resistant PIR Detector",UEI,XHS1-UE,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/uei-comcast-xfinity-pet-resistant-pir-detector/
-"Unbranded CC2531 Sniffer Bare Board USB Module",Unbranded,CC2531,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/unbranded-cc2531-sniffer-bare-board-usb-module/
-"Unbranded PA Zigbee Wireless Module",Unbranded,CC2538+CC2592,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/unbranded-pa-zigbee-wireless-module/
-"Visonic Magnetic Door & Window Contact Sensor",Visonic,"MCT-340 E",Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/visonic-magnetic-door-window-contact-sensor/
-"Visonic Magnetic Door & Window Contact Sensor MCT-340 SMA",Visonic,"MCT-340 SMA",Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/visonic-magnetic-door-window-contact-sensor-mct-340-sma/
-"WallyHome Multi-Sensor",WallyHome,U02I007C.01,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/wallyhome-multi-sensor/
-"WeBee CC2530+CC2591 Zigbee Module",WeBee,Z-002,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/webee-cc2530cc2591-zigbee-module/
 "WiZ Color A19 Bulb",WiZ,WiZColorA19,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/wiz-color-a19-bulb/
 "WiZ Tunable White A19 6-Pack",WiZ,WiZTunableA19-6,Bulb,WiFi,1,Supported,https://www.domotics.info/smart-home/wiz-tunable-white-a19-6-pack/
 "Wyze Cam v3",Wyze,WyzeCamV3,Camera,WiFi,0,Partial,https://www.domotics.info/smart-home/wyze-cam-v3/
-"Xiaomi Honeywell Fire Alarm Smoke Detector",Xiaomi,JTYJ-GD-01LM/BW,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/xiaomi-honeywell-fire-alarm-smoke-detector/
 "Xiaomi Mi Power Plug US",Xiaomi,ZNCZ12LM,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/xiaomi-mi-power-plug-us/
 "Yale Real Living Push Button Deadbolt Lock",Yale,YRD210,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-real-living-push-button-deadbolt-lock/
 "Yale Assure Lock Keypad Deadbolt",Yale,YRD216,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-keypad-deadbolt/
-"Yale Real Living™ Touchscreen Deadbolt Lock",Yale,YRD220,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-real-living-touchscreen-deadbolt-lock/
 "Yale Assure Lock Touchscreen Deadbolt",Yale,YRD226,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-touchscreen-deadbolt/
 "Yale Assure Lock Keyed",Yale,YRD226NR,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-keyed/
-"Yale Assure Lock Key Free Touchscreen Deadbolt",Yale,YRD246,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-key-free-touchscreen-deadbolt/
-"Yale Assure Lock SL Key Free Touchscreen Deadbolt",Yale,YRD256,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-sl-key-free-touchscreen-deadbolt/
 "Yale Assure SL Z-Wave",Yale,YRD256-ZW2-0BP,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-sl-z-wave/
-"Yale Assure Lock with Bluetooth",Yale,YRD446,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-with-bluetooth/
 "Yale Assure Lock 2 Z-Wave",Yale,YRD450-ZW2,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-2-z-wave/
-"Yale Real Living Touchscreen Lever Lock",Yale,YRL220,Lock,Zigbee,1,Supported,https://www.domotics.info/smart-home/yale-real-living-touchscreen-lever-lock/
 "Yale Assure Lock 2 Touch Z-Wave",Yale,YaleAL2TouchZW,Lock,Z-Wave,1,Supported,https://www.domotics.info/smart-home/yale-assure-lock-2-touch-z-wave/
 "Yale Assure Lock 2 Wi-Fi Extended Range",Yale,YaleAL2WiFiER,Lock,WiFi,0,"Cloud only",https://www.domotics.info/smart-home/yale-assure-lock-2-wi-fi-extended-range/
 "Yale Smart Lock with Matter",Yale,YaleMatterLock,Lock,Thread,1,Supported,https://www.domotics.info/smart-home/yale-smart-lock-with-matter/
-"Z-Wave.Me Multi-Protocol Controller",Z-Wave.Me,ZMEEWB7-ZW-ZB,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/z-waveme-multi-protocol-controller/
-"Z-Wave.Me Dual Protocol Z-Wave & Zigbee USB Adapter",Z-Wave.Me,ZME_ZSTATION_ZW_ZB,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/z-waveme-dual-protocol-z-wave-zigbee-usb-adapter/
-"Z-Wave.Me Dual Protocol Z-Wave & Zigbee Mini PCI-Express Extension Board",Z-Wave.Me,ZME_mPCIe_ZW_ZB,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/z-waveme-dual-protocol-z-wave-zigbee-mini-pci-express-extension-board/
-"Zemismart 12W RGBW Downlight",Zemismart,ZM-DL-01,Light,Zigbee,1,Supported,https://www.domotics.info/smart-home/zemismart-12w-rgbw-downlight/
-"Zemismart PIR Sensor",Zemismart,ZXZPIR,Sensor,Zigbee,1,Supported,https://www.domotics.info/smart-home/zemismart-pir-sensor/
 "Zen Thermostat",Zen,Zen-01-W,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/zen-thermostat/
 "Zooz ZEN14 800LR Outdoor Double Plug",Zooz,ZEN14,Plug,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen14-800lr-outdoor-double-plug/
 "Zooz ZEN16 800LR MultiRelay",Zooz,ZEN16,Relay,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen16-800lr-multirelay/
@@ -518,13 +208,11 @@ name,brand,model,type,protocol,works_without_the_cloud,home_assistant,url
 "Zooz ZEN76 800LR Switch",Zooz,ZEN76,Switch,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen76-800lr-switch/
 "Zooz ZEN77 800LR Dimmer",Zooz,ZEN77,Dimmer,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zen77-800lr-dimmer/
 "Zooz ZST39 800LR Z-Wave Stick",Zooz,ZST39LR,Hub,Z-Wave,1,Supported,https://www.domotics.info/smart-home/zooz-zst39-800lr-z-wave-stick/
-"dresden elektronik RaspBee Raspberry Pi Zigbee Gateway","dresden elektronik",BN-600052,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/dresden-elektronik-raspbee-raspberry-pi-zigbee-gateway/
 "dresden elektronik ConBee II Zigbee USB Gateway","dresden elektronik",BN-600107,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/dresden-elektronik-conbee-ii-zigbee-usb-gateway/
 "dresden elektronik RaspBee II Raspberry Pi Zigbee Gateway","dresden elektronik",BN-600108,Hub,Zigbee,1,Supported,https://www.domotics.info/smart-home/dresden-elektronik-raspbee-ii-raspberry-pi-zigbee-gateway/
 "eWeLink Plug 10A US",eWeLink,SWITCH-ZR03,Plug,Zigbee,1,Supported,https://www.domotics.info/smart-home/ewelink-plug-10a-us/
 "ecobee Smart Thermostat Enhanced",ecobee,EcobeeEnhanced,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-enhanced/
 "ecobee Smart Thermostat Essential",ecobee,EcobeeEssential,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-essential/
 "ecobee Smart Thermostat Premium",ecobee,EcobeePremium,Thermostat,WiFi,1,Supported,https://www.domotics.info/smart-home/ecobee-smart-thermostat-premium/
-"essentials Smart Home Heizkörperthermostat Premium",essentials,120112,Thermostat,Zigbee,1,Supported,https://www.domotics.info/smart-home/essentials-smart-home-heizkorperthermostat-premium/
 "eufy Indoor Cam E220",eufy,EufyE220,Camera,WiFi,1,Partial,https://www.domotics.info/smart-home/eufy-indoor-cam-e220/
 "yooksmart Window Treatment",yooksmart,D10110,Cover,Zigbee,1,Supported,https://www.domotics.info/smart-home/yooksmart-window-treatment/
